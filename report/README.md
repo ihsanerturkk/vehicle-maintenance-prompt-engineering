@@ -1,9 +1,9 @@
 # Final report
 
-The approved report is titled:
-
 **Improving Vehicle Maintenance Report Analysis Using Prompt Engineering and Generative AI**
 
-It is a five-page English-language course project report with methodology, scores, discussion, limitations, conclusion, and references.
+The five-page English-language course project report includes methodology, results, discussion, limitations, conclusion, and references.
 
-**PDF upload pending:** Add the final checked PDF containing the repository hyperlink to this directory. The README points to the original work and should not be mistaken for the PDF itself.
+**[Open the final PDF report](Vehicle_Maintenance_Prompt_Engineering_Final.pdf)**
+
+The report includes a hyperlink back to this public repository. The remaining original prompt transcripts, response records, and screenshots are being organized separately; the PDF upload itself is complete.
